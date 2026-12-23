@@ -48,9 +48,7 @@ export const EXPERIENCE: Job[] = [
       "Contributed on-board computer hardware to MARMOTSat, a 3U ionospheric research CubeSat built by nearly 60 UVic contributors and launched on SpaceX's Transporter-17 in July 2026.",
     bullets: [
       'Selected 40+ components by checking electrical, power-dissipation, thermal and footprint requirements against manufacturer datasheets, finalizing the on-board computer’s bill of materials for production.',
-      'Sourced parts and coordinated with vendors on lead times so the BOM was ready for scheduled fabrication.',
-      'Hand-assembled prototype boards by reflow soldering 0805, 0603 and SOIC parts, then verified power rails and signal continuity on the bench before subsystem integration.',
-      'Wrote a repeatable assembly and bring-up test procedure that other members used to test later board revisions.',
+      'Hand-assembled prototype boards by reflow soldering 0805, 0603 and SOIC parts for subsystem integration.',
     ],
   },
   {
@@ -136,7 +134,7 @@ export const PROJECTS: Project[] = [
     description:
       'Trained a PPO reinforcement-learning model on SageMaker to drive the re:Invent 2018 track. Iterated on reward design for centerline, speed and steering smoothness, then analyzed the sim-to-real gap on the physical car.',
     metric: '8.596 s simulated lap',
-    tags: ['Python', 'TensorFlow', 'PPO', 'AWS SageMaker'],
+    tags: ['Python', 'PPO', 'AWS SageMaker'],
     code: 'https://github.com/tanujdargan/uvic-deepracer',
   },
   {
